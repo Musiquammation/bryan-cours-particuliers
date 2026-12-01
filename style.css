@@ -196,3 +196,11 @@ footer { text-align: center; padding: 40px 24px 50px; color: var(--muted); font-
   .subj, .chalk text, .reveal { opacity: 1; transform: none; }
   .chalk .draw { stroke-dashoffset: 0; }
 }
+
+/* Cartes matières compactes */
+.card { display: flex; align-items: center; gap: 18px; padding: 24px 26px; }
+.card .card-icon { margin-bottom: 0; flex-shrink: 0; }
+.card h3 { margin: 0; font-size: 1.5rem; }
+.bio .bac { color: var(--accent); }
+@media (max-width: 900px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
