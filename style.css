@@ -204,3 +204,7 @@ footer { text-align: center; padding: 40px 24px 50px; color: var(--muted); font-
 .bio .bac { color: var(--accent); }
 @media (max-width: 900px) { .cards { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+
+/* Tarifs sur une colonne, texte justifié */
+.pricing-box { grid-template-columns: 1fr; }
+.lead, .bio, .pricing-box p:not(.big-price) { text-align: justify; hyphens: auto; }
